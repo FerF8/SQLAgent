@@ -1,0 +1,19 @@
+[project]
+name = "sql-agent"
+version = "0.1.0"
+description = "SQL agent with human-in-the-loop review using Anthropic Claude"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "anthropic>=0.39.0",
+    "flask>=3.0.0",
+    "openai>=1.0.0",
+    "pymysql>=1.1.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.scripts]
+sql-agent = "main:main"
+
+[dependency-groups]
+dev = []

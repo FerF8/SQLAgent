@@ -1,0 +1,34 @@
+{
+  "mysql://mysql-db-develop.cg1ey9hwcvzi.us-east-1.rds.amazonaws.com:3306/appointment": [
+    {
+      "from_table": "appointments",
+      "from_column": "id",
+      "to_table": "appointment_details",
+      "to_column": "appointmentId"
+    },
+    {
+      "from_table": "appointment_surgical_record",
+      "from_column": "appointment_id",
+      "to_table": "appointments",
+      "to_column": "id"
+    }
+  ],
+  "mysql://mysql-db-develop.cg1ey9hwcvzi.us-east-1.rds.amazonaws.com:3306/appointment|mysql://mysql-db-develop.cg1ey9hwcvzi.us-east-1.rds.amazonaws.com:3306/patients": [
+    {
+      "from_alias": "appointment",
+      "from_table": "appointments",
+      "from_column": "patientId",
+      "to_alias": "patients",
+      "to_table": "patients",
+      "to_column": "id"
+    },
+    {
+      "from_alias": "appointment",
+      "from_table": "appointments",
+      "from_column": "id",
+      "to_alias": "appointment",
+      "to_table": "appointment_details",
+      "to_column": "appointmentId"
+    }
+  ]
+}

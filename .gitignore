@@ -1,0 +1,12 @@
+.DS_Store
+# Accidental RDS endpoint files (hostnames are sensitive)
+*rds.amazonaws.com
+
+# Local env with secrets (use .env.example as template)
+.env
+# Named DB connections (may contain credentials)
+db_connections.json
+.venv/
+__pycache__/
+*.pyc
+*.db
